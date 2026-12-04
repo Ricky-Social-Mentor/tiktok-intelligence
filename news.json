@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T07:33:51Z",
+  "updated_at": "2026-12-04T07:58:46Z",
   "articles": [
     {
       "id": "https-news-google-com-rss-articles-cbmihgjbvv95cuxoszlerxhfu0luvlnfbzzluuppwmrzszrjoeryowpnlxllrenlv",
@@ -11,6 +11,17 @@
       "category": "Aggiornamenti TikTok",
       "confidence": "emerging",
       "published_at": "2026-11-30T11:39:00Z"
+    },
+    {
+      "id": "https-news-google-com-rss-articles-cbmigafbvv95cuxncextefpndun2wk9myzrxruhvog1muvhav2qyu0v4ykoxz0lle",
+      "title": "Programma pilota per creator (Francia/Germania/Irlanda/Italia/Spagna) - TikTok",
+      "summary": "Programma pilota per creator (Francia/Germania/Irlanda/Italia/Spagna) TikTok",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcExTeFpNdUN2Wk9mYzRXRUhvOG1mUVhaV2QyU0V4YkoxZ0lLeUtPX2FuN2x0ZzkxTnNvNzg4Smtua3ROXzVnNXJacnpjcEdETEl2bDVyVkV5X0hOTl8tTmRsRVcyc1cyOXg3TnNFdTByYkt0VGc4Q0pVbm9CeXVvYQ?oc=5",
+      "source": "TikTok",
+      "source_url": "https://seller-it.tiktok.com",
+      "category": "TikTok Shop ufficiale",
+      "confidence": "verified",
+      "published_at": "2026-11-27T08:00:00Z"
     },
     {
       "id": "https-news-google-com-rss-articles-cbmiiwfbvv95cuxqsxvjcdytnmjku1zna2piumnwqlnhvza4bkxptvzhemwwym15z",
@@ -35,6 +46,17 @@
       "published_at": "2026-11-16T11:28:22Z"
     },
     {
+      "id": "https-news-google-com-rss-articles-cbmigafbvv95cuxov09lb0tjqzktdvfty19zz3buqkv1qkzvy1hqnu0yuwhfavfft",
+      "title": "Linee guida di TikTok Shop su gioco d’azzardo e omaggi - TikTok",
+      "summary": "Linee guida di TikTok Shop su gioco d’azzardo e omaggi TikTok",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOV09lb0tJQzktdVFTY19zZ3BuQkV1QkZvY1hQNU0yUWhfaVFfTkcybnUxQ3FQTC1xd0plOTl6VmJsVHdOZWNDVVZkRktJSFQxVW1vdFhmcHV1SDU0X1BSTVYyaTFWbEtnM2FYdWlxVlRFZXMwbXhzTURpZnp3dnI2aQ?oc=5",
+      "source": "TikTok",
+      "source_url": "https://seller-it.tiktok.com",
+      "category": "TikTok Shop ufficiale",
+      "confidence": "verified",
+      "published_at": "2026-11-12T08:00:00Z"
+    },
+    {
       "id": "https-news-google-com-rss-articles-cbmigafbvv95cuxod0ptvdhwtvdrstfprwnknhb0m00ymdnmznb2blfhrnb1ektcn",
       "title": "Guida all'onboarding dei venditori su TikTok Shop nell'UE - TikTok",
       "summary": "Guida all'onboarding dei venditori su TikTok Shop nell'UE TikTok",
@@ -57,32 +79,10 @@
       "published_at": "2026-11-09T08:00:00Z"
     },
     {
-      "id": "https-news-google-com-rss-articles-cbmigafbvv95cuxncextefpndun2wk9myzrxruhvog1muvhav2qyu0v4ykoxz0lle",
-      "title": "Programma pilota per i creator - TikTok",
-      "summary": "Programma pilota per i creator TikTok",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcExTeFpNdUN2Wk9mYzRXRUhvOG1mUVhaV2QyU0V4YkoxZ0lLeUtPX2FuN2x0ZzkxTnNvNzg4Smtua3ROXzVnNXJacnpjcEdETEl2bDVyVkV5X0hOTl8tTmRsRVcyc1cyOXg3TnNFdTByYkt0VGc4Q0pVbm9CeXVvYQ?oc=5",
-      "source": "TikTok",
-      "source_url": "https://seller-it.tiktok.com",
-      "category": "TikTok Shop ufficiale",
-      "confidence": "verified",
-      "published_at": "2026-11-06T08:00:00Z"
-    },
-    {
       "id": "https-news-google-com-rss-articles-cbmigafbvv95cuxoquxvxzdosm1sauh4s3rzn0vsn09lbhj4ngptnndkafnlv3v0t",
       "title": "EU:Termini e condizioni del Programma Livelli e Vantaggi per i Creator di TikTok Shop - TikTok",
       "summary": "EU:Termini e condizioni del Programma Livelli e Vantaggi per i Creator di TikTok Shop TikTok",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOQUxvXzdOSm1saUh4S3RZN0VsN09lbHJ4NGptNndkaFNlV3V0TnBQR1N5dkJBYnR0bjJwaTl1anJhaXJfeEt5ZHNJMElaSVh5cjF5YncxSkQ1SGhyVzQ2OXBxWWhkbUtGU0VqT1NWU0xlamhuZ3pNWnF6M01QX2Z2QQ?oc=5",
-      "source": "TikTok",
-      "source_url": "https://seller-it.tiktok.com",
-      "category": "TikTok Shop ufficiale",
-      "confidence": "verified",
-      "published_at": "2026-10-19T07:00:00Z"
-    },
-    {
-      "id": "https-news-google-com-rss-articles-cbmigafbvv95cuxnz1rumnpbzuf1ogdms2jmtfh1ctb6mfd2rxdrn2pjy1llc2r1s",
-      "title": "Termini e Condizioni per il Venditore per le Offerte in Diretta nell’UE (LIVE Bidding) - TikTok",
-      "summary": "Termini e Condizioni per il Venditore per le Offerte in Diretta nell’UE (LIVE Bidding) TikTok",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZ1RuMnpBZUF1OGdMS2JMTFh1cTB6MFd2RXdrN2pjY1llc2R1SGlXQUl3cWpZV1A1TTN5QjhDVUNlVHZ3NnNxT1JQdVlPMk1OemJOWkpTcWRCSGFfb2J2d0QzeC1SSExtT0VWS2tjY1ZqdHRnN3d6ckctVDNwcG1XMw?oc=5",
       "source": "TikTok",
       "source_url": "https://seller-it.tiktok.com",
       "category": "TikTok Shop ufficiale",
@@ -99,28 +99,6 @@
       "category": "TikTok Shop ufficiale",
       "confidence": "verified",
       "published_at": "2026-10-13T07:00:00Z"
-    },
-    {
-      "id": "https-news-google-com-rss-articles-cbmibefvx3lxtfa0vknpaxjrbvpjutg1aw5sz0xzwtdoemxuwwz6wfrty1h2rgz4r",
-      "title": "TikTok introduce nuovi strumenti basati sull’IA per aiutare gli inserzionisti a trasformare la scoperta in azione e risultati concreti per il business - Newsroom | TikTok",
-      "summary": "TikTok introduce nuovi strumenti basati sull’IA per aiutare gli inserzionisti a trasformare la scoperta in azione e risultati concreti per il business Newsroom | TikTok",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA0VkNpaXJRbVpJUTg1aW5sZ0xzWTdOemxuWWZ6WFRtY1h2RGZ4R1IwUm9ROHJYLTVvN20tTWhNQVRGY1ZnR0x4bDZCQlRKcE1BdHNoWXJ1Y2RDS2RMV1NaUW1uYnNuc294WnhOcw?oc=5",
-      "source": "Newsroom | TikTok",
-      "source_url": "https://newsroom.tiktok.com",
-      "category": "Funzioni TikTok",
-      "confidence": "verified",
-      "published_at": "2026-10-05T07:00:00Z"
-    },
-    {
-      "id": "https-news-google-com-rss-articles-cbmiuwfbvv95cuxnsup5bxh3a0f1mwher3bloc16a0hiudjqac1qu2floxzmn2xxw",
-      "title": "TikTok spinge sull’AI agentica: nuovi strumenti per advertising, search e shopping - Engage.it",
-      "summary": "TikTok spinge sull’AI agentica: nuovi strumenti per advertising, search e shopping Engage.it",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSUp5bXh3a0F1MWhER3BLOC16a0hIUDJQaC1qU2FlOXZMN2xXWHZ1UkVHUU5QSWM5d0JRRnNCU0YtS01YZDZwakx5NW9rLTZ5aHF4WU9ZRkM5MGIwUHdzbzhsZWxKNEEwb3NDMG96R3FQUFdCaE9yT29WclBhVWJSR3c4emh6RnoxWFVZeWRtU1hLV0hsOWY1cDlXNks3TThMX083QVV5bjAtUDZXbjJSMHpJQ3hOb0k3VFp3?oc=5",
-      "source": "Engage.it",
-      "source_url": "https://www.engage.it",
-      "category": "Creator e formazione",
-      "confidence": "emerging",
-      "published_at": "2026-10-05T07:00:00Z"
     }
   ],
   "source_note": "Feed in italiano, limitato a contenuti recenti; apri la fonte originale per verificare i dettagli.",
