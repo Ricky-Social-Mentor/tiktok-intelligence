@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T07:40:58Z",
+  "updated_at": "2026-12-06T20:36:42Z",
   "articles": [
     {
       "id": "https-news-google-com-rss-articles-cbmihgjbvv95cuxoszlerxhfu0luvlnfbzzluuppwmrzszrjoeryowpnlxllrenlv",
@@ -24,6 +24,28 @@
       "published_at": "2026-11-27T08:00:00Z"
     },
     {
+      "id": "https-news-google-com-rss-articles-cbmibefvx3lxte41vmrebgu2z1fqdk9pq2nlbtfpbu9iec11wejrvml5zxdzauw0m",
+      "title": "TikTok me l’ha fatto comprare: il trend per vendere di più - Shopify",
+      "summary": "TikTok me l’ha fatto comprare: il trend per vendere di più Shopify",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE41VmREbGU2Z1FQdk9pQ2NLbTFPbU9ieC11WEJrVml5ZXdzaUw0MEs5WkhjS2lYTVpWb200SWZxZDduMTlNTTA0cXNQZlJrWTR1al9SUmhFSkZCbldLYXc4WUpwYU9CT3d3M21wTw?oc=5",
+      "source": "Shopify",
+      "source_url": "https://www.shopify.com",
+      "category": "Creator italiani",
+      "confidence": "emerging",
+      "published_at": "2026-11-21T08:00:00Z"
+    },
+    {
+      "id": "https-news-google-com-rss-articles-cbmiiwfbvv95cuxqsxvjcdytnmjku1zna2piumnwqlnhvza4bkxptvzhemwwym15z",
+      "title": "Nuovi strumenti per garantire chiarezza e controllo sui contenuti generati con l’IA - Newsroom | TikTok",
+      "summary": "Nuovi strumenti per garantire chiarezza e controllo sui contenuti generati con l’IA Newsroom | TikTok",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSXVjcDYtNmJKU1ZNa2pIUmNWQlNHVzA4bkxPTVZhemwwYm15ZUVQZjZvTTNZUk9ndzYzRUx0UkhMeVpvX0ZuSGxyWEliUTNJTXRZaGs5LVFYYW9UcW44c0NXel9ROW9qb2N0dnFGbnJVcUU2bVA0Z2V6WHpfNzN4bEM5MHpoOHJDMllz?oc=5",
+      "source": "Newsroom | TikTok",
+      "source_url": "https://newsroom.tiktok.com",
+      "category": "Funzioni TikTok",
+      "confidence": "verified",
+      "published_at": "2026-11-19T08:00:00Z"
+    },
+    {
       "id": "https-news-google-com-rss-articles-cbmiwafbvv95cuxqyzrkc0fbm2lvm0gxanm5btvvrmdqamxmtlf4qxnjbnq1cwrwd",
       "title": "Kantar: TikTok è il touchpoint che più contribuisce alla differenziazione dei brand - Engage.it",
       "summary": "Kantar: TikTok è il touchpoint che più contribuisce alla differenziazione dei brand Engage.it",
@@ -46,6 +68,17 @@
       "published_at": "2026-11-12T08:00:00Z"
     },
     {
+      "id": "https-news-google-com-rss-articles-cbmigafbvv95cuxpulvdwfl6x2djmdlidthjtvf6azjroxhmxzjkajn3tmy5u1zhd",
+      "title": "Termini e Condizioni per l’Acquirente per le Offerte in Diretta nell’UE (LIVE Bidding) - TikTok",
+      "summary": "Termini e Condizioni per l’Acquirente per le Offerte in Diretta nell’UE (LIVE Bidding) TikTok",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPUlVDWFl6X2dJMDlidThJTVF6azJrOXhmXzJKajN3TmY5U1ZHd3Zfa1prZzFyYTNEVDgycG5Na0RMUDN0dmtDekVCVUIyYVE3V29YOC11V0o4bE43aGxkS3liYlBlZmRyS3hvQmh5OFJzU1hPTHhnNjRRM2laSGhiWg?oc=5",
+      "source": "TikTok",
+      "source_url": "https://seller-it.tiktok.com",
+      "category": "TikTok Shop ufficiale",
+      "confidence": "verified",
+      "published_at": "2026-11-12T07:53:10Z"
+    },
+    {
       "id": "https-news-google-com-rss-articles-cbmigafbvv95cuxod0ptvdhwtvdrstfprwnknhb0m00ymdnmznb2blfhrnb1ektcn",
       "title": "Guida all'onboarding dei venditori su TikTok Shop nell'UE - TikTok",
       "summary": "Guida all'onboarding dei venditori su TikTok Shop nell'UE TikTok",
@@ -55,17 +88,6 @@
       "category": "TikTok Shop ufficiale",
       "confidence": "verified",
       "published_at": "2026-11-11T08:00:00Z"
-    },
-    {
-      "id": "https-news-google-com-rss-articles-cbmigafbvv95cuxnudvudunlvepmdvvpohfymvnrae9sctdjlwi2amdsymdjbllrm",
-      "title": "Condizioni d'uso per i Creator di TikTok Shop UE - TikTok",
-      "summary": "Condizioni d'uso per i Creator di TikTok Shop UE TikTok",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUDVUdUNLVEpMdVVpOHFYMVNRaE9scTdJLWI2amdsYmdjbllRMWVPaGx5ZkNGSW9xZjVKYnl5Nlhyd1BoZXctZkp4WmU2dXJTZHVhUU9COTNjRHNZSm1EUVNHaUFfTGJ1OWctcWVsMEV1eG5aeTM3NjN2UlVTV3JSLQ?oc=5",
-      "source": "TikTok",
-      "source_url": "https://seller-it.tiktok.com",
-      "category": "TikTok Shop ufficiale",
-      "confidence": "verified",
-      "published_at": "2026-11-09T08:00:00Z"
     },
     {
       "id": "https-news-google-com-rss-articles-cbmigafbvv95cuxonkd1defddunlvzbibkhcmxc4audxbg94ttzsstlvohvyuzret",
@@ -135,8 +157,5 @@
     }
   ],
   "source_note": "Feed in italiano, limitato a contenuti recenti; apri la fonte originale per verificare i dettagli.",
-  "collection_warnings": [
-    "Funzioni TikTok: HTTPError",
-    "Novità ufficiali recenti: HTTPError"
-  ]
+  "collection_warnings": []
 }
