@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T08:22:09Z",
+  "updated_at": "2026-12-08T02:08:38Z",
   "articles": [
     {
       "id": "https-news-google-com-rss-articles-cbmihgjbvv95cuxoszlerxhfu0luvlnfbzzluuppwmrzszrjoeryowpnlxllrenlv",
@@ -55,17 +55,6 @@
       "category": "Marketing italiano recente",
       "confidence": "emerging",
       "published_at": "2026-11-16T11:28:22Z"
-    },
-    {
-      "id": "https-news-google-com-rss-articles-cbmigafbvv95cuxov09lb0tjqzktdvfty19zz3buqkv1qkzvy1hqnu0yuwhfavfft",
-      "title": "Linee guida di TikTok Shop su gioco d’azzardo e omaggi - TikTok",
-      "summary": "Linee guida di TikTok Shop su gioco d’azzardo e omaggi TikTok",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOV09lb0tJQzktdVFTY19zZ3BuQkV1QkZvY1hQNU0yUWhfaVFfTkcybnUxQ3FQTC1xd0plOTl6VmJsVHdOZWNDVVZkRktJSFQxVW1vdFhmcHV1SDU0X1BSTVYyaTFWbEtnM2FYdWlxVlRFZXMwbXhzTURpZnp3dnI2aQ?oc=5",
-      "source": "TikTok",
-      "source_url": "https://seller-it.tiktok.com",
-      "category": "TikTok Shop ufficiale",
-      "confidence": "verified",
-      "published_at": "2026-11-12T08:00:00Z"
     },
     {
       "id": "https-news-google-com-rss-articles-cbmigafbvv95cuxpulvdwfl6x2djmdlidthjtvf6azjroxhmxzjkajn3tmy5u1zhd",
@@ -168,7 +157,5 @@
     }
   ],
   "source_note": "Feed in italiano, limitato a contenuti recenti; apri la fonte originale per verificare i dettagli.",
-  "collection_warnings": [
-    "Strategia contenuti: HTTPError"
-  ]
+  "collection_warnings": []
 }
