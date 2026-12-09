@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T18:37:07Z",
+  "updated_at": "2026-12-09T11:32:41Z",
   "articles": [
     {
       "id": "https-news-google-com-rss-articles-cbmihgjbvv95cuxoszlerxhfu0luvlnfbzzluuppwmrzszrjoeryowpnlxllrenlv",
@@ -57,17 +57,6 @@
       "published_at": "2026-11-16T11:28:22Z"
     },
     {
-      "id": "https-news-google-com-rss-articles-cbmigafbvv95cuxntetwukjwlww1re93wjhaqtnveu1yqljjn2psallzznb2a1rne",
-      "title": "EU:Termini e condizioni del Programma Livelli e Vantaggi per i Creator di TikTok Shop - TikTok",
-      "summary": "EU:Termini e condizioni del Programma Livelli e Vantaggi per i Creator di TikTok Shop TikTok",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTEtWUkJWLWw1RE93WjhaQTNveU1yQlJJN2psallzZnB2a1RneHMydlFSSmpxNHdTMHpaVUJTV1hST1llekpLUDRJbjR3Sm5yeWlIcXF4ejgxdEtsdU9aZnFaTTFzSHkwMTZ2U3lNMlloc0pVdGhZc1BNSlVtV1FaMA?oc=5",
-      "source": "TikTok",
-      "source_url": "https://seller-it.tiktok.com",
-      "category": "TikTok Shop ufficiale",
-      "confidence": "verified",
-      "published_at": "2026-11-11T18:13:04Z"
-    },
-    {
       "id": "https-news-google-com-rss-articles-cbmigafbvv95cuxod0ptvdhwtvdrstfprwnknhb0m00ymdnmznb2blfhrnb1ektcn",
       "title": "Guida all'onboarding dei venditori su TikTok Shop nell'UE - TikTok",
       "summary": "Guida all'onboarding dei venditori su TikTok Shop nell'UE TikTok",
@@ -77,17 +66,6 @@
       "category": "TikTok Shop ufficiale",
       "confidence": "verified",
       "published_at": "2026-11-11T08:00:00Z"
-    },
-    {
-      "id": "https-news-google-com-rss-articles-cbmigafbvv95cuxonkd1defddunlvzbibkhcmxc4audxbg94ttzsstlvohvyuzret",
-      "title": "Controlla Prima di Pubblicare: Guida allo Strumento di Pre-Controllo Video - TikTok",
-      "summary": "Controlla Prima di Pubblicare: Guida allo Strumento di Pre-Controllo Video TikTok",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxONkd1dEFDdUNlVzBibkhCMXc4aUdXbG94TTZSSTlVOHVyUzRETUtUS2Q3Y09KbGdCQ3NjU1FuVVlkM2YzNmpnaG0zVXI1d1dacVd0YTY2aTVPTzFUUU5Ma1l2cGdKeWFkSkZQalJrWEgtQXVZYjlaWGp4RW1fa2VqZg?oc=5",
-      "source": "TikTok",
-      "source_url": "https://seller-it.tiktok.com",
-      "category": "TikTok Shop ufficiale",
-      "confidence": "verified",
-      "published_at": "2026-11-06T08:00:00Z"
     },
     {
       "id": "https-news-google-com-rss-articles-cbmigafbvv95cuxnzhqtemk3ufjpnla0ytfysdc5nefzsgprvwe3v2dhue9laxy2t",
@@ -113,5 +91,10 @@
     }
   ],
   "source_note": "Feed in italiano, limitato a contenuti recenti; apri la fonte originale per verificare i dettagli.",
-  "collection_warnings": []
+  "collection_warnings": [
+    "Creator marketing: HTTPError",
+    "IA e strumenti ufficiali: HTTPError",
+    "Video e retention: HTTPError",
+    "Novità ufficiali recenti: HTTPError"
+  ]
 }
