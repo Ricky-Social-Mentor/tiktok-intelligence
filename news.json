@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T03:11:44Z",
+  "updated_at": "2026-12-10T22:54:49Z",
   "articles": [
     {
       "id": "https-news-google-com-rss-articles-cbmihgjbvv95cuxoszlerxhfu0luvlnfbzzluuppwmrzszrjoeryowpnlxllrenlv",
@@ -10,7 +10,7 @@
       "source_url": "https://www.rainews.it",
       "category": "Aggiornamenti TikTok",
       "confidence": "emerging",
-      "published_at": "2026-11-30T11:39:00Z"
+      "published_at": "2026-11-30T08:00:00Z"
     },
     {
       "id": "https-news-google-com-rss-articles-cbmigafbvv95cuxncextefpndun2wk9myzrxruhvog1muvhav2qyu0v4ykoxz0lle",
@@ -30,7 +30,7 @@
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE41VmREbGU2Z1FQdk9pQ2NLbTFPbU9ieC11WEJrVml5ZXdzaUw0MEs5WkhjS2lYTVpWb200SWZxZDduMTlNTTA0cXNQZlJrWTR1al9SUmhFSkZCbldLYXc4WUpwYU9CT3d3M21wTw?oc=5",
       "source": "Shopify",
       "source_url": "https://www.shopify.com",
-      "category": "Trend e creator",
+      "category": "Vendita e business",
       "confidence": "emerging",
       "published_at": "2026-11-21T08:00:00Z"
     },
