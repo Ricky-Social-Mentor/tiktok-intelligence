@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T11:32:41Z",
+  "updated_at": "2026-12-10T03:11:44Z",
   "articles": [
     {
       "id": "https-news-google-com-rss-articles-cbmihgjbvv95cuxoszlerxhfu0luvlnfbzzluuppwmrzszrjoeryowpnlxllrenlv",
@@ -91,10 +91,5 @@
     }
   ],
   "source_note": "Feed in italiano, limitato a contenuti recenti; apri la fonte originale per verificare i dettagli.",
-  "collection_warnings": [
-    "Creator marketing: HTTPError",
-    "IA e strumenti ufficiali: HTTPError",
-    "Video e retention: HTTPError",
-    "Novità ufficiali recenti: HTTPError"
-  ]
+  "collection_warnings": []
 }
