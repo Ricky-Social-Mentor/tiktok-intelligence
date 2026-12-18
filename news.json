@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T05:29:34Z",
+  "updated_at": "2026-12-18T12:53:22Z",
   "articles": [
     {
       "id": "https-news-google-com-rss-articles-cbmitgfbvv95cuxorjjvm0jyshdfvw11durjy0rwvvpsq0j3vfnaetgxa3doewoxc",
@@ -121,19 +121,11 @@
       "category": "Creator e formazione",
       "confidence": "emerging",
       "published_at": "2026-10-28T07:00:00Z"
-    },
-    {
-      "id": "https-news-google-com-rss-articles-cbmigafbvv95cuxoquxvxzdosm1sauh4s3rzn0vsn09lbhj4ngptnndkafnlv3v0t",
-      "title": "EU:Termini e condizioni del Programma Livelli e Vantaggi per i Creator di TikTok Shop - TikTok",
-      "summary": "EU:Termini e condizioni del Programma Livelli e Vantaggi per i Creator di TikTok Shop TikTok",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOQUxvXzdOSm1saUh4S3RZN0VsN09lbHJ4NGptNndkaFNlV3V0TnBQR1N5dkJBYnR0bjJwaTl1anJhaXJfeEt5ZHNJMElaSVh5cjF5YncxSkQ1SGhyVzQ2OXBxWWhkbUtGU0VqT1NWU0xlamhuZ3pNWnF6M01QX2Z2QQ?oc=5",
-      "source": "TikTok",
-      "source_url": "https://seller-it.tiktok.com",
-      "category": "TikTok Shop ufficiale",
-      "confidence": "verified",
-      "published_at": "2026-10-19T07:00:00Z"
     }
   ],
   "source_note": "Feed in italiano, limitato a contenuti recenti; apri la fonte originale per verificare i dettagli.",
-  "collection_warnings": []
+  "collection_warnings": [
+    "Social media Italia recente: HTTPError",
+    "Innovazione e imprese recenti: HTTPError"
+  ]
 }
