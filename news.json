@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T21:24:42Z",
+  "updated_at": "2026-12-20T05:10:01Z",
   "articles": [
     {
       "id": "https-news-google-com-rss-articles-cbmitgfbvv95cuxorjjvm0jyshdfvw11durjy0rwvvpsq0j3vfnaetgxa3doewoxc",
@@ -55,6 +55,17 @@
       "category": "TikTok Shop ufficiale",
       "confidence": "verified",
       "published_at": "2026-11-27T08:00:00Z"
+    },
+    {
+      "id": "https-news-google-com-rss-articles-cbmijwfbvv95cuxpsxk0ckhdvk80mhfvoxq0wxvflthjm3hwuwzkeldra1bhbvbms",
+      "title": "TikTok, motore di crescita per l'economia - Avvenire",
+      "summary": "TikTok, motore di crescita per l'economia Avvenire",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSXk0ckhDVk80MHFvOXQ0WXVfLThJM3hWUWZKeldRa1BhbVBMSHhlSUJ3dTFYSW1neE1pblFsRnFLdUJ6Skt5Y0FuVnhGUmh2TE5VS1Jacnk4SzJqZTBhN0FReDI3LW91b2VWcjFBXzdfbEJreWM3Mzkzak52WFdxcUYzbWJDSGhJRlpUeWpFNA?oc=5",
+      "source": "Avvenire",
+      "source_url": "https://www.avvenire.it",
+      "category": "Aggiornamenti TikTok",
+      "confidence": "emerging",
+      "published_at": "2026-11-23T08:00:00Z"
     },
     {
       "id": "https-news-google-com-rss-articles-cbmiwafbvv95cuxqyzrkc0fbm2lvm0gxanm5btvvrmdqamxmtlf4qxnjbnq1cwrwd",
