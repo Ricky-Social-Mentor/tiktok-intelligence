@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T00:42:12Z",
+  "updated_at": "2026-12-22T14:11:00Z",
   "articles": [
     {
       "id": "https-news-google-com-rss-articles-cbmitgfbvv95cuxorjjvm0jyshdfvw11durjy0rwvvpsq0j3vfnaetgxa3doewoxc",
@@ -33,6 +33,17 @@
       "category": "Aggiornamenti TikTok",
       "confidence": "emerging",
       "published_at": "2026-12-10T08:00:00Z"
+    },
+    {
+      "id": "https-news-google-com-rss-articles-cbmiiwfbvv95cuxqsxvjcdytnmjku1zna2piumnwqlnhvza4bkxptvzhemwwym15z",
+      "title": "Nuovi strumenti per garantire chiarezza e controllo sui contenuti generati con l’IA - Newsroom | TikTok",
+      "summary": "Nuovi strumenti per garantire chiarezza e controllo sui contenuti generati con l’IA Newsroom | TikTok",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSXVjcDYtNmJKU1ZNa2pIUmNWQlNHVzA4bkxPTVZhemwwYm15ZUVQZjZvTTNZUk9ndzYzRUx0UkhMeVpvX0ZuSGxyWEliUTNJTXRZaGs5LVFYYW9UcW44c0NXel9ROW9qb2N0dnFGbnJVcUU2bVA0Z2V6WHpfNzN4bEM5MHpoOHJDMllz?oc=5",
+      "source": "Newsroom | TikTok",
+      "source_url": "https://newsroom.tiktok.com",
+      "category": "Funzioni TikTok",
+      "confidence": "verified",
+      "published_at": "2026-12-09T08:00:00Z"
     },
     {
       "id": "https-news-google-com-rss-articles-cbmihgjbvv95cuxoszlerxhfu0luvlnfbzzluuppwmrzszrjoeryowpnlxllrenlv",
