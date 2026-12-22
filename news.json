@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-22T14:11:00Z",
+  "updated_at": "2026-12-22T23:12:26Z",
   "articles": [
+    {
+      "id": "https-news-google-com-rss-articles-cbmiy0fvx3lxte15auhsrnlhsnpyytv6cf9lodhuohbasxo1skxlegfum3qtzkxwt",
+      "title": "Quanto TikTok Spiegazione di Pays Creators Per View nel 2027 - AFFiNCO",
+      "summary": "Quanto TikTok Spiegazione di Pays Creators Per View nel 2027 AFFiNCO",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE15aUhsRnlhSnpYYTV6cF9LODhUOHBaSXo1SkxLeGFUM3QtZkxwTE5ha2YwbVA4RUJGSlZoZ1Q3VXlnMXZielNqbjRiSnc1ci1sdnZRUFdrd2gzdVhhS1c5d1NsQQ?oc=5",
+      "source": "AFFiNCO",
+      "source_url": "https://affinco.com",
+      "category": "Crescita pratica",
+      "confidence": "emerging",
+      "published_at": "2026-12-18T20:57:48Z"
+    },
     {
       "id": "https-news-google-com-rss-articles-cbmitgfbvv95cuxorjjvm0jyshdfvw11durjy0rwvvpsq0j3vfnaetgxa3doewoxc",
       "title": "TikTok, in calo dopo anni di boom e Instagram in crescita: i possibili perché - Influenxer",
@@ -135,5 +146,7 @@
     }
   ],
   "source_note": "Feed in italiano, limitato a contenuti recenti; apri la fonte originale per verificare i dettagli.",
-  "collection_warnings": []
+  "collection_warnings": [
+    "Creator e strumenti: HTTPError"
+  ]
 }
