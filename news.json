@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T23:12:26Z",
+  "updated_at": "2026-12-23T06:08:11Z",
   "articles": [
     {
       "id": "https-news-google-com-rss-articles-cbmiy0fvx3lxte15auhsrnlhsnpyytv6cf9lodhuohbasxo1skxlegfum3qtzkxwt",
@@ -33,17 +33,6 @@
       "category": "Creator italiani",
       "confidence": "emerging",
       "published_at": "2026-12-11T15:38:19Z"
-    },
-    {
-      "id": "https-news-google-com-rss-articles-cbmiqgfbvv95cuxqrvfuukg1rg1km19qtlrqcg40aju1ndnuv2xtmu9xuwfoxzflu",
-      "title": "TikTok, ora si possono ripubblicare anche i commenti: ecco come fare - Cosmopolitan",
-      "summary": "TikTok, ora si possono ripubblicare anche i commenti: ecco come fare Cosmopolitan",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRVFuUkg1RG1KM19QTlRQcG40ajU1NDNUV2xtMU9xUWFOXzFLUllZeEZ3X0NrLTl3Wm8tSjRDTU5uZk9NV1ZDWDZ6aURKUklWS3RXT2stamNsdUJNU2hWTmxQa0psUklLc1drU0huZzdMUXliVTJZN3NYVncxWEJHNTNKSDRnRmZjOERPWW1QS2JlaHU1czJ5Z3loTmRnUFdXRllwblBZdDVjUQ?oc=5",
-      "source": "Cosmopolitan",
-      "source_url": "https://www.cosmopolitan.com",
-      "category": "Aggiornamenti TikTok",
-      "confidence": "emerging",
-      "published_at": "2026-12-10T08:00:00Z"
     },
     {
       "id": "https-news-google-com-rss-articles-cbmiiwfbvv95cuxqsxvjcdytnmjku1zna2piumnwqlnhvza4bkxptvzhemwwym15z",
@@ -147,6 +136,6 @@
   ],
   "source_note": "Feed in italiano, limitato a contenuti recenti; apri la fonte originale per verificare i dettagli.",
   "collection_warnings": [
-    "Creator e strumenti: HTTPError"
+    "Marketing italiano recente: HTTPError"
   ]
 }
