@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T06:12:04Z",
+  "updated_at": "2026-12-25T13:56:20Z",
   "articles": [
     {
       "id": "https-news-google-com-rss-articles-cbmiy0fvx3lxte15auhsrnlhsnpyytv6cf9lodhuohbasxo1skxlegfum3qtzkxwt",
@@ -66,6 +66,17 @@
       "category": "TikTok Shop ufficiale",
       "confidence": "verified",
       "published_at": "2026-11-27T08:00:00Z"
+    },
+    {
+      "id": "https-news-google-com-rss-articles-cbmibefvx3lxte41vmrebgu2z1fqdk9pq2nlbtfpbu9iec11wejrvml5zxdzauw0m",
+      "title": "TikTok me l’ha fatto comprare: il trend per vendere di più - Shopify",
+      "summary": "TikTok me l’ha fatto comprare: il trend per vendere di più Shopify",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE41VmREbGU2Z1FQdk9pQ2NLbTFPbU9ieC11WEJrVml5ZXdzaUw0MEs5WkhjS2lYTVpWb200SWZxZDduMTlNTTA0cXNQZlJrWTR1al9SUmhFSkZCbldLYXc4WUpwYU9CT3d3M21wTw?oc=5",
+      "source": "Shopify",
+      "source_url": "https://www.shopify.com",
+      "category": "Vendita e business",
+      "confidence": "emerging",
+      "published_at": "2026-11-21T08:00:00Z"
     },
     {
       "id": "https-news-google-com-rss-articles-cbmiwafbvv95cuxqyzrkc0fbm2lvm0gxanm5btvvrmdqamxmtlf4qxnjbnq1cwrwd",
