@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T13:15:10Z",
+  "updated_at": "2026-12-26T21:56:07Z",
   "articles": [
     {
       "id": "https-news-google-com-rss-articles-cbmiy0fvx3lxte15auhsrnlhsnpyytv6cf9lodhuohbasxo1skxlegfum3qtzkxwt",
@@ -146,9 +146,5 @@
     }
   ],
   "source_note": "Feed in italiano, limitato a contenuti recenti; apri la fonte originale per verificare i dettagli.",
-  "collection_warnings": [
-    "Guide social: HTTPError",
-    "Community e commenti: HTTPError",
-    "SEO creator recente: HTTPError"
-  ]
+  "collection_warnings": []
 }
