@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T05:52:32Z",
+  "updated_at": "2026-12-27T13:26:58Z",
   "articles": [
     {
       "id": "https-news-google-com-rss-articles-cbmiy0fvx3lxte15auhsrnlhsnpyytv6cf9lodhuohbasxo1skxlegfum3qtzkxwt",
@@ -11,17 +11,6 @@
       "category": "Crescita pratica",
       "confidence": "emerging",
       "published_at": "2026-12-18T20:57:48Z"
-    },
-    {
-      "id": "https-news-google-com-rss-articles-cbmitgfbvv95cuxorjjvm0jyshdfvw11durjy0rwvvpsq0j3vfnaetgxa3doewoxc",
-      "title": "TikTok, in calo dopo anni di boom e Instagram in crescita: i possibili perché - Influenxer",
-      "summary": "TikTok, in calo dopo anni di boom e Instagram in crescita: i possibili perché Influenxer",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORjJVM0JySHdfVW11dURJY0RWVVpSQ0J3VFNaeTgxa3dOeWoxcXdGQlkxa2s2VDFSUEhFQ3psUUE2MG55YnpnZnVwbk5CVk1Yc1hJVHZhaDByZjFhNngzRFZRZHN6RnRTbE1TSXcwZm8yRVRPX1lrZnRtVlVLQTg1M2tQNUkwVklvSl9qVERMcExmMnd2Q2syTHRlOUlkWl9hWGUwTTM0dzdGX2VWVWh0QThDbmZnUQ?oc=5",
-      "source": "Influenxer",
-      "source_url": "https://www.influenxer.it",
-      "category": "Brand e partnership",
-      "confidence": "emerging",
-      "published_at": "2026-12-15T08:30:00Z"
     },
     {
       "id": "https-news-google-com-rss-articles-cbmi2wfbvv95cuxqumv0wndtchjfugzpsxr0ws0ytfrmduxsdxvyu1darwz5slp5b",
@@ -146,5 +135,7 @@
     }
   ],
   "source_note": "Feed in italiano, limitato a contenuti recenti; apri la fonte originale per verificare i dettagli.",
-  "collection_warnings": []
+  "collection_warnings": [
+    "Brand e partnership: HTTPError"
+  ]
 }
