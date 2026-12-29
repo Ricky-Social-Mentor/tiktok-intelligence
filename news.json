@@ -1,17 +1,6 @@
 {
-  "updated_at": "2026-12-28T22:33:49Z",
+  "updated_at": "2026-12-29T07:15:30Z",
   "articles": [
-    {
-      "id": "https-news-google-com-rss-articles-cbmitgfbvv95cuxorjjvm0jyshdfvw11durjy0rwvvpsq0j3vfnaetgxa3doewoxc",
-      "title": "TikTok, in calo dopo anni di boom e Instagram in crescita: i possibili perché - Influenxer",
-      "summary": "TikTok, in calo dopo anni di boom e Instagram in crescita: i possibili perché Influenxer",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORjJVM0JySHdfVW11dURJY0RWVVpSQ0J3VFNaeTgxa3dOeWoxcXdGQlkxa2s2VDFSUEhFQ3psUUE2MG55YnpnZnVwbk5CVk1Yc1hJVHZhaDByZjFhNngzRFZRZHN6RnRTbE1TSXcwZm8yRVRPX1lrZnRtVlVLQTg1M2tQNUkwVklvSl9qVERMcExmMnd2Q2syTHRlOUlkWl9hWGUwTTM0dzdGX2VWVWh0QThDbmZnUQ?oc=5",
-      "source": "Influenxer",
-      "source_url": "https://www.influenxer.it",
-      "category": "Brand e partnership",
-      "confidence": "emerging",
-      "published_at": "2026-12-15T08:30:00Z"
-    },
     {
       "id": "https-news-google-com-rss-articles-cbmi2wfbvv95cuxqumv0wndtchjfugzpsxr0ws0ytfrmduxsdxvyu1darwz5slp5b",
       "title": "TikTok presenta High Growth 30: D&G, Gucci, Haleon e Kiko Milano tra i brand che si sono distinti nel 2026 - Engage.it",
@@ -24,17 +13,6 @@
       "published_at": "2026-12-11T15:38:19Z"
     },
     {
-      "id": "https-news-google-com-rss-articles-cbmiiwfbvv95cuxqsxvjcdytnmjku1zna2piumnwqlnhvza4bkxptvzhemwwym15z",
-      "title": "Nuovi strumenti per garantire chiarezza e controllo sui contenuti generati con l’IA - Newsroom | TikTok",
-      "summary": "Nuovi strumenti per garantire chiarezza e controllo sui contenuti generati con l’IA Newsroom | TikTok",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSXVjcDYtNmJKU1ZNa2pIUmNWQlNHVzA4bkxPTVZhemwwYm15ZUVQZjZvTTNZUk9ndzYzRUx0UkhMeVpvX0ZuSGxyWEliUTNJTXRZaGs5LVFYYW9UcW44c0NXel9ROW9qb2N0dnFGbnJVcUU2bVA0Z2V6WHpfNzN4bEM5MHpoOHJDMllz?oc=5",
-      "source": "Newsroom | TikTok",
-      "source_url": "https://newsroom.tiktok.com",
-      "category": "Funzioni TikTok",
-      "confidence": "verified",
-      "published_at": "2026-12-09T08:00:00Z"
-    },
-    {
       "id": "https-news-google-com-rss-articles-cbmihgjbvv95cuxoszlerxhfu0luvlnfbzzluuppwmrzszrjoeryowpnlxllrenlv",
       "title": "TikTok, nuovi strumenti per le famiglie: più controlli e attenzione ai contenuti creati con l'IA - RaiNews",
       "summary": "TikTok, nuovi strumenti per le famiglie: più controlli e attenzione ai contenuti creati con l'IA RaiNews",
@@ -44,6 +22,17 @@
       "category": "Aggiornamenti TikTok",
       "confidence": "emerging",
       "published_at": "2026-11-30T08:00:00Z"
+    },
+    {
+      "id": "https-news-google-com-rss-articles-cbmigafbvv95cuxncextefpndun2wk9myzrxruhvog1muvhav2qyu0v4ykoxz0lle",
+      "title": "Programma pilota per creator (Francia/Germania/Irlanda/Italia/Spagna) - TikTok",
+      "summary": "Programma pilota per creator (Francia/Germania/Irlanda/Italia/Spagna) TikTok",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcExTeFpNdUN2Wk9mYzRXRUhvOG1mUVhaV2QyU0V4YkoxZ0lLeUtPX2FuN2x0ZzkxTnNvNzg4Smtua3ROXzVnNXJacnpjcEdETEl2bDVyVkV5X0hOTl8tTmRsRVcyc1cyOXg3TnNFdTByYkt0VGc4Q0pVbm9CeXVvYQ?oc=5",
+      "source": "TikTok",
+      "source_url": "https://seller-it.tiktok.com",
+      "category": "TikTok Shop ufficiale",
+      "confidence": "verified",
+      "published_at": "2026-11-27T08:00:00Z"
     },
     {
       "id": "https-news-google-com-rss-articles-cbmibefvx3lxte41vmrebgu2z1fqdk9pq2nlbtfpbu9iec11wejrvml5zxdzauw0m",
@@ -79,6 +68,17 @@
       "published_at": "2026-11-16T08:00:00Z"
     },
     {
+      "id": "https-news-google-com-rss-articles-cbmigafbvv95cuxod0ptvdhwtvdrstfprwnknhb0m00ymdnmznb2blfhrnb1ektcn",
+      "title": "Guida all'onboarding dei venditori su TikTok Shop nell'UE - TikTok",
+      "summary": "Guida all'onboarding dei venditori su TikTok Shop nell'UE TikTok",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOd0ptVDhWTVdrSTFPRWNKNHB0M00yMDNMZnB2blFHRnB1ektCN2EzZHh1d2VJNHFUanlBSEJpWmJPNkhaZ0ZwdDY0NV9vLVdYUVEwWTMwWk1pbWhkcXU2OTV3MFJzU1BEbFBUN2lUX1gzRjk5LUN4dE9SZTJVZkJDVw?oc=5",
+      "source": "TikTok",
+      "source_url": "https://seller-it.tiktok.com",
+      "category": "TikTok Shop ufficiale",
+      "confidence": "verified",
+      "published_at": "2026-11-11T08:00:00Z"
+    },
+    {
       "id": "https-news-google-com-rss-articles-cbmirajbvv95cuxnauhktfftc0ldrgpkbwtgnv95d2dhvjc3axgwuk1gden5c056m",
       "title": "TikTok e creator, l'economia passa dai social: ecco come cambia il volto delle imprese - RaiNews",
       "summary": "TikTok e creator, l'economia passa dai social: ecco come cambia il volto delle imprese RaiNews",
@@ -102,5 +102,8 @@
     }
   ],
   "source_note": "Feed in italiano, limitato a contenuti recenti; apri la fonte originale per verificare i dettagli.",
-  "collection_warnings": []
+  "collection_warnings": [
+    "Guide social: HTTPError",
+    "Brand e partnership: HTTPError"
+  ]
 }
