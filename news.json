@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T06:33:38Z",
+  "updated_at": "2026-12-31T19:55:02Z",
   "articles": [
     {
       "id": "https-news-google-com-rss-articles-cbmitgfbvv95cuxorjjvm0jyshdfvw11durjy0rwvvpsq0j3vfnaetgxa3doewoxc",
@@ -124,5 +124,7 @@
     }
   ],
   "source_note": "Feed in italiano, limitato a contenuti recenti; apri la fonte originale per verificare i dettagli.",
-  "collection_warnings": []
+  "collection_warnings": [
+    "Strategia contenuti: HTTPError"
+  ]
 }
