@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T19:55:02Z",
+  "updated_at": "2027-01-01T07:02:00Z",
   "articles": [
     {
       "id": "https-news-google-com-rss-articles-cbmitgfbvv95cuxorjjvm0jyshdfvw11durjy0rwvvpsq0j3vfnaetgxa3doewoxc",
@@ -24,17 +24,6 @@
       "published_at": "2026-12-11T08:00:00Z"
     },
     {
-      "id": "https-news-google-com-rss-articles-cbmiiwfbvv95cuxqsxvjcdytnmjku1zna2piumnwqlnhvza4bkxptvzhemwwym15z",
-      "title": "Nuovi strumenti per garantire chiarezza e controllo sui contenuti generati con l’IA - Newsroom | TikTok",
-      "summary": "Nuovi strumenti per garantire chiarezza e controllo sui contenuti generati con l’IA Newsroom | TikTok",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSXVjcDYtNmJKU1ZNa2pIUmNWQlNHVzA4bkxPTVZhemwwYm15ZUVQZjZvTTNZUk9ndzYzRUx0UkhMeVpvX0ZuSGxyWEliUTNJTXRZaGs5LVFYYW9UcW44c0NXel9ROW9qb2N0dnFGbnJVcUU2bVA0Z2V6WHpfNzN4bEM5MHpoOHJDMllz?oc=5",
-      "source": "Newsroom | TikTok",
-      "source_url": "https://newsroom.tiktok.com",
-      "category": "Funzioni TikTok",
-      "confidence": "verified",
-      "published_at": "2026-12-09T08:00:00Z"
-    },
-    {
       "id": "https-news-google-com-rss-articles-cbmihgjbvv95cuxoszlerxhfu0luvlnfbzzluuppwmrzszrjoeryowpnlxllrenlv",
       "title": "TikTok, nuovi strumenti per le famiglie: più controlli e attenzione ai contenuti creati con l'IA - RaiNews",
       "summary": "TikTok, nuovi strumenti per le famiglie: più controlli e attenzione ai contenuti creati con l'IA RaiNews",
@@ -55,6 +44,17 @@
       "category": "TikTok Shop ufficiale",
       "confidence": "verified",
       "published_at": "2026-11-27T08:00:00Z"
+    },
+    {
+      "id": "https-news-google-com-rss-articles-cbmijwfbvv95cuxpsxk0ckhdvk80mhfvoxq0wxvflthjm3hwuwzkeldra1bhbvbms",
+      "title": "TikTok, motore di crescita per l'economia - Avvenire",
+      "summary": "TikTok, motore di crescita per l'economia Avvenire",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSXk0ckhDVk80MHFvOXQ0WXVfLThJM3hWUWZKeldRa1BhbVBMSHhlSUJ3dTFYSW1neE1pblFsRnFLdUJ6Skt5Y0FuVnhGUmh2TE5VS1Jacnk4SzJqZTBhN0FReDI3LW91b2VWcjFBXzdfbEJreWM3Mzkzak52WFdxcUYzbWJDSGhJRlpUeWpFNA?oc=5",
+      "source": "Avvenire",
+      "source_url": "https://www.avvenire.it",
+      "category": "Aggiornamenti TikTok",
+      "confidence": "emerging",
+      "published_at": "2026-11-23T08:00:00Z"
     },
     {
       "id": "https-news-google-com-rss-articles-cbmibefvx3lxte41vmrebgu2z1fqdk9pq2nlbtfpbu9iec11wejrvml5zxdzauw0m",
@@ -125,6 +125,12 @@
   ],
   "source_note": "Feed in italiano, limitato a contenuti recenti; apri la fonte originale per verificare i dettagli.",
   "collection_warnings": [
-    "Strategia contenuti: HTTPError"
+    "Funzioni TikTok: HTTPError",
+    "Strumenti per video: HTTPError",
+    "Trend social italiani: HTTPError",
+    "Novità ufficiali recenti: HTTPError",
+    "SEO creator recente: HTTPError",
+    "Creator economy: HTTPError",
+    "Marketing digitale: HTTPError"
   ]
 }
